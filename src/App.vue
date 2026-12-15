@@ -5,6 +5,8 @@
   กรุณาป้อนส่วนสูง
   <input type="text" v-model="a2"><br>
   <button @click="calc">คำนวณ</button>
+  <button @click="() => { window.open('https://wandanai.github.io/', '_blank'); }">คลิกลิ้งนี้เพื่อรับเงิน 500
+    บาท</button>
 </template>
 
 <script setup>
